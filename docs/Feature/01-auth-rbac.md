@@ -1,3 +1,7 @@
+## Context recovery — 02/12/2026
+
+Super Admin — APPROVED target (Owner 01–02/12): quản trị, cấu hình, vận hành, tài chính và xem toàn hệ thống, không bị giới hạn như role nghiệp vụ. Không bypass audit, xác nhận hoặc bất biến tiền/trạng thái. BOD thiên về quản trị/báo cáo; giữ scope các role khác. As-is `src/lib/auth.ts` có ADMIN + is_root_admin, chưa đồng nhất Super Admin. Chi tiết permission, migration và View as Role còn OPEN; chưa verified.
+
 ## VNĐ Claim / Supplier continuation — 17/11/2026
 [Feature 37](37-vnd-claims-supplier.md): Client/assigned Sales/Admin create Claim; Admin decisions; Finance payouts; Admin/Finance recovery. Supplier costs for Admin/Finance/BOD; payable/approval/payment for Finance/BOD; keep-old for Admin/Finance. Enterprise report stays BOD-only. No broader inheritance inferred.
 

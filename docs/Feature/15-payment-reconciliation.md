@@ -1,3 +1,7 @@
+## Context recovery — 02/12/2026
+
+APPROVED GĐ1 chỉ ghi nhận tiền VNĐ; thanh toán ngoại tệ ghi số USD và tỷ giá trong Note, không xây hạch toán đa tiền tệ. Supplier báo giá được DMD chuyển sang VNĐ trước xử lý, FX USD–VNĐ chỉ dùng phát giá ePacket theo spec. Không đổi lịch sử USD hoặc độ chính xác VNĐ. Client Finance UX xem Feature 08.
+
 # Payment reconciliation
 
 ## Client Reconciliation continuation — 25/10/2026

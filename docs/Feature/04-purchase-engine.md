@@ -1,5 +1,9 @@
+## Context recovery — 02/12/2026
+
+UX Blueprint — APPROVED direction: Admin dùng hàng chờ xử lý; bulk entry/paste, lỗi từng Order, giữ đơn chưa thành công để sửa/retry, không mua lại đơn thành công. Nhóm lỗi dữ liệu (thiếu Balance, sai/trùng dữ liệu) và hệ thống (thiếu giá, lỗi mua). Chi tiết tương tác Client Bulk Purchase còn OPEN. Credit Term VNĐ chỉ cảnh báo theo Feature 44, khác Debt overdue.
+
 ## VND continuation — 17/11/2026
-UPS now uses the same VND consent/FIFO/reserve/one-time charge engine as automatic ePacket/Yun. Pricing refresh uses current published accounts and confirmed globals; published selling remains versioned. Missing price stays an Admin error; no zero quote or automatic Supplier send. Overdue VND Debt/Statement Credit Term block issuance/Purchase.
+UPS now uses the same VND consent/FIFO/reserve/one-time charge engine as automatic ePacket/Yun. Pricing refresh uses current published accounts and confirmed globals; published selling remains versioned. Missing price stays an Admin error; no zero quote or automatic Supplier send. Historical 17/11 wording superseded by Feature 44: overdue VNĐ Credit Term warns only; overdue Debt and manual lock remain separate purchase gates.
 
 [Current implementation, acceptance and remaining boundaries](35-service-v1-completion.md). This delta supersedes earlier delivery-status statements below only within the named new-account VND scope; broader V1 completion is not claimed.
 

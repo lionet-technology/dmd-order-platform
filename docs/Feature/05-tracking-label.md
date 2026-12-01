@@ -1,3 +1,7 @@
+## Context recovery — 02/12/2026
+
+Recovered Owner feedback (30/09 và 01/10): thứ tự Tracking, Status, thời gian vận chuyển (ETD đến hôm nay hoặc Delivered), Client Order ID, Service, Client, DMD ID. Exception/Alert riêng khỏi queue cập nhật theo ETD. Bulk sheet dễ paste, filter dễ thấy, loại đơn đủ tracking/label khỏi queue cần xử lý; màu xen kẽ theo Order, cùng Order cùng màu, Supplier/Lot nhập một lần theo Order khi phù hợp cấu trúc. Đây là yêu cầu/feedback lịch sử, chưa xác minh đủ UI hiện hành; không suy diễn mọi chi tiết đã nghiệm thu.
+
 ## Operational VNĐ increment — 16/11/2026
 [Feature 33](33-vnd-manual-purchase.md) now delivers a **bounded Chuyên tuyến Manual Quote slice** for explicitly activated, empty Client accounts: Purchase Request → price consent/scoped override → atomic Reserve/Awaiting Funds/FIFO → complete Tracking+Label charge → exact VNĐ ledger → Order correction/fees/tax → route-policy cancellation and Supplier follow-up. Existing USD data is never converted or relabelled. This does **not** complete automatic-service Purchase, Statements/Debt/reporting cutover, shipping Edit, Cancel & Duplicate or Client Add-on.
 This section supersedes older blanket “no operational VNĐ/consent/FIFO/correction delivery” statements only within that scope. All wider gaps remain.

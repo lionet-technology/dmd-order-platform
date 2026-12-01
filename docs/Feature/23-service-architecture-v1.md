@@ -1,3 +1,7 @@
+## Context recovery — 02/12/2026
+
+APPROVED phase boundary: Cargo là GĐ2 hoàn thiện Report. Chuỗi first mile → kho xuất khẩu → thủ tục xuất khẩu → mid-mile → thủ tục nhập khẩu → kho nhập khẩu/fulfillment → last mile. Mỗi cấu phần có thể là Service/SubService riêng; một Supplier có thể cover nhiều công đoạn và tính chi phí theo phần việc. DEFERRED chi tiết model/allocation/build. Hợp nhất hệ thống Label hiện tại sau cùng, ngoài scope hiện tại.
+
 ## VNĐ Claim / Supplier continuation — 17/11/2026
 [Feature 37](37-vnd-claims-supplier.md) records Claim approval/pool/execution/recovery, Supplier actual-to-payable/payment and categorized reporting. This partial delivery supersedes blanket absence statements below within its named scope only; full V1/pilot acceptance is not claimed.
 

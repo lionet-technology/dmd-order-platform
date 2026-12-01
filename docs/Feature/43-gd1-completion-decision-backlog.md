@@ -1,3 +1,7 @@
+## Context recovery — 02/12/2026
+
+Current continuation 02/12: baseline technical TEST 26/11 đã có evidence; Owner chuyển sang thống nhất UX Blueprint V1 trước implementation/UAT cuối. Điểm tiếp tục: chốt KPI2 (Feature 16), thiết kế Client Bulk Purchase Journey (Feature 02/04). Không tự coi Blueprint đã build; pilot thật, deployment SHA/health và các P0/P1 chưa giải quyết vẫn OPEN. Xem ../../PROJECT_CONTEXT.md.
+
 # Giai đoạn 1 · Trạng thái hoàn thiện và quyết định nghiệp vụ tiếp theo
 
 Rà soát ngày 18/11/2026. Điểm xuất phát `92250ef` trùng local HEAD, origin/main và main trên GitHub. Phạm vi chính là tài khoản VNĐ mở mới. Nguồn giá `docs/data/service-v1/net-cost-final-2.xlsx` giữ SHA-256 `a41d4e540f8e0023b859b32c6b415d744a6c9e095dd3f3b3a4590327b9fb68d2`. Các trạng thái ngày cũ trong Feature 31 và index phải đọc cùng các đợt triển khai 33–42.

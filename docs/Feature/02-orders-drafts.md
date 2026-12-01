@@ -1,3 +1,7 @@
+## Context recovery — 02/12/2026
+
+UX Blueprint — APPROVED direction: Client bulk-first, vẫn hỗ trợ tạo từng Order; single carton mặc định, multi-lot/carton không gây ma sát cho ca phổ biến. Catalog chỉ dịch vụ được cấp; ẩn Supplier/account nội bộ. Custom gửi yêu cầu để Admin chọn route và báo giá. Chi tiết Client Bulk Purchase Journey là điểm thiết kế tiếp theo, chưa duyệt toàn bộ UI.
+
 ## Current requirements — handoff 16/11/2026
 [Canonical full handoff](DMD_Service_Architecture_V1_Implementation_Handoff_2026-11-16.md) and [audited HEAD gaps](31-service-v1-build-gap.md) supersede contrary dated requirements below. Earlier dated sections are historical where inconsistent, not concurrent current rules.
 - APPROVED: cancellation policy per Service/Sub-Service/Supplier route; no global 90/100. Admin may support 100%, never bypass shipment denial. Claim refund is separate. Combined Duplicate uses policy with optional Admin support, not unconditional 100%.

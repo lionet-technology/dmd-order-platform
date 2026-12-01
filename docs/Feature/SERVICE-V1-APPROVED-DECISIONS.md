@@ -1,3 +1,7 @@
+## Context recovery — 02/12/2026
+
+Owner decisions 01–02/12: xem Feature 01 (Super Admin), 03/19/23 (Route và Cargo GĐ2), 15 (VNĐ, FX chỉ phát giá ePacket), 25 (manual discount), 08/44 (Client Finance UX), 16/22 (Financial Health/Fixed Cost). Không coi approved target là implemented. Điểm tiếp tục ../../PROJECT_CONTEXT.md.
+
 ## Claim NEXT · Triển khai vận hành 18/11/2026
 
 [Feature 45](45-vnd-monthly-commission-closing.md) ghi quyết định tự chốt snapshot hoa hồng VNĐ theo tháng lịch giờ Việt Nam. GĐ1 không có duyệt quyết toán hoặc chốt tay. Chi trả theo dõi riêng. Claim test cũ thiếu phân bổ được đánh dấu và bỏ qua trong snapshot. Điều chỉnh của Order kỳ đã khóa tính vào tháng quyết định/posting, kèm kỳ gốc.

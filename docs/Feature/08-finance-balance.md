@@ -1,3 +1,7 @@
+## Context recovery — 02/12/2026
+
+APPROVED Client Finance UX: Balance/Credit/Debt; hai bảng Thanh toán và Chi phí song song, cuộn riêng; chi phí liên tục nhóm tuần mới nhất trước, Excel từng tuần ngay header, không cần chọn tuần trước, không thêm chỉ tiêu phải thanh toán tuần. Desktop 40/60 là gợi ý bố cục, mobile xếp dọc. Snapshot đã khóa không đổi; liên kết refund muộn xem Feature 44. Chưa nghiệm thu UI target.
+
 ## VND continuation — 17/11/2026
 New-account VND now has exact Add-on revenue/cost revisions, manual Debt transfer and prospective interest, Payment interest→principal→Balance settlement, immutable consecutive Statements with journal cursors and late posting carry-forward. Financial posting can exceed credit with no automatic Debt. Claim Refund Balance is explicitly unavailable until its separate VND cutover.
 

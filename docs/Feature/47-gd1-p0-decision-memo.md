@@ -1,3 +1,7 @@
+## Context recovery — 02/12/2026
+
+Current continuation: giữ OPEN credit note identity, void evidence/cutoff, tax mapping, historical claim allocation và quyền chi tiết. Super Admin direction đã Approved (Feature 01), không đồng nghĩa các quyền ghi cụ thể đã triển khai. Financial Health mới xem Feature 16.
+
 # GĐ1 · Quyết định tài chính trước pilot · 21/11/2026
 
 Nền đối chiếu là local HEAD, origin/main và GitHub main tại `9e103f9e6f6258ad9acf5b5cadff7a087151361f`. Phạm vi VNĐ cho tài khoản mới. Các mục OPEN bên dưới cần Owner/Finance xác nhận.

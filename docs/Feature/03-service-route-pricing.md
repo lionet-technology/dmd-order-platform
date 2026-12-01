@@ -1,3 +1,7 @@
+## Context recovery — 02/12/2026
+
+APPROVED UX architecture: Service là nhóm dịch vụ, SubService là phân nhánh, Supplier là đối tác cung ứng. Route kết hợp ba cấu hình, quản trị availability/hold, giá, phí, phụ phí, giới hạn. Service và Supplier là hai góc nhìn cùng cấu hình Route, không có hai nguồn chỉnh sửa độc lập. Không suy diễn phải chuyển toàn bộ global/shared pricing vào bảng Route; đối chiếu Feature 23–29.
+
 ## Rate USD–VND — 16/11/2026
 [Current versioned Rate and ePacket USD-source conversion](29-service-v1-fx.md): Admin save/confirm, new VND quote snapshots, immutable history. Operational VND Purchase/ledger cutover remains incomplete.
 

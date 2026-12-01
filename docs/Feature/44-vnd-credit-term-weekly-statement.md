@@ -1,3 +1,7 @@
+## Context recovery — 02/12/2026
+
+APPROVED UX bổ sung: Excel từng tuần tái lập snapshot đã chốt; Refund/Adjustment ghi nhận kỳ phát sinh tài chính, có liên kết về Order/kỳ gốc và khi xem kỳ cũ phải thấy liên kết, không thay số đã chốt. Chi tiết hiển thị chưa verified.
+
 # Credit Term và Weekly Statement Client VNĐ
 
 ## Số tuần và sức mua

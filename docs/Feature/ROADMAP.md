@@ -1,3 +1,7 @@
+## Context recovery — 02/12/2026
+
+APPROVED Owner 02/12: GĐ1 Express và quản trị vận hành; GĐ2 Cargo hoàn thiện Report (Feature 23); hợp nhất hệ thống Label đang sử dụng với Report là giai đoạn sau cùng, chưa bàn thiết kế. Thay thế thứ tự GĐ2 Label/GĐ3 Cargo lịch sử bên dưới. Milestone hiện tại UX Blueprint V1 trước implementation/Owner UAT.
+
 ## Claim NEXT · Triển khai vận hành 18/11/2026
 
 [Feature 42](42-vnd-claim-refund-next.md) cập nhật Claim Client/Supplier nhiều Order, chronology Processing, Complete, hai watchlist và link thủ công. GP/commission sau Refund liên nhóm giữ OPEN. Pilot chứng từ thật và rehearsal môi trường triển khai tiếp tục chờ xác nhận. Các mốc cũ bên dưới mô tả phạm vi từng đợt trước.

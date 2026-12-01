@@ -1,3 +1,7 @@
+## Context recovery — 02/12/2026
+
+Current status: các PASS bên dưới là lịch sử TEST theo phiên bản; GP-Net trước Refund đã được mở rộng theo quyết định 25/11 (Feature 42/47), không dùng mô tả cũ làm target. UX Blueprint mới đang thiết kế, chưa Owner acceptance. Xem UAT-GD1-PILOT-2026-11-26.md và ../../PROJECT_CONTEXT.md.
+
 # GĐ1 Acceptance Checklist · DMD Order Platform
 
 Audit chức năng VNĐ cho tài khoản mở mới, 20/11/2026, repo chính thức `/Users/quan/Developer/report`. Nền xác minh độc lập `25faf1227b822e8305fe277a2ab18ee9eff183b7` trên local HEAD, origin/main và GitHub main. Nguồn chuẩn gồm [Approved Decisions](SERVICE-V1-APPROVED-DECISIONS.md), [Feature 43](43-gd1-completion-decision-backlog.md) và [bằng chứng trước audit](../../artifacts/gd1-final-2026-11-20/VERIFICATION.md).

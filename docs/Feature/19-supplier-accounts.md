@@ -1,3 +1,7 @@
+## Context recovery — 02/12/2026
+
+APPROVED UX direction: Supplier quản lý đối tác, tài nguyên, Route cung ứng, template, Actual Cost, Finance, Emergency Hold; liên kết cùng Route ở Service Management (Feature 03). Không tự mở quyền Supplier portal hoặc thay đổi financial permissions.
+
 ## VNĐ receivable / notification continuation — 17/11/2026
 [Feature 38](38-vnd-supplier-receivables.md) adds a separate VNĐ Supplier receivable/offset/correction/reversal slice and durable scoped Claim decision/refund notifications. Legacy USD rules below are not a VNĐ migration. Supplementary imports, Supplier period closing, Control Tower integration and full pilot remain pending.
 

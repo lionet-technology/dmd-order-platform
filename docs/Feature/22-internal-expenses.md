@@ -1,3 +1,7 @@
+## Context recovery — 02/12/2026
+
+APPROVED scope clarification: Internal Expenses ghi chi phí đầu tư/kế hoạch triển khai và chi phí phát sinh vận hành; không phải Fixed Cost. Fixed Cost là chi phí cố định phục vụ KPI1, có bảng riêng và tổng hợp cuối tháng (Feature 16). Không tự map tổng chi tiêu nội bộ vào Fixed Cost; cách liên kết nếu cần còn OPEN.
+
 # Chi tiêu nội bộ — VND
 
 **Trạng thái:** Implemented MVP; kiểm chứng 27/10/2026; chưa nghiệm thu production.

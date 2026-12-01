@@ -1,3 +1,7 @@
+## Context recovery — 02/12/2026
+
+Manual Discount UX target xem Feature 25. Không thay thế rule consent, reserve, issuance lock và delta correction đã duyệt. Chưa xác minh implementation dropdown mới.
+
 ## VND continuation — 17/11/2026
 Separate Admin shipping edit is implemented for VND Draft/Purchasing before any Tracking OR Label, including carton/Lot changes and explicit China region. After a manual offer, the confirmation dialog shows the current offer and the proposed Service's automatic price. Admin chooses to keep the offer or apply the automatic price, then the Client confirms the new revision. Keep the prior reserve during pending consent/funds. Existing offer, post-charge correction and Tracking/Label operations remain separate.
 

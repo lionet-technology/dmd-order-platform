@@ -1,3 +1,7 @@
+## Context recovery — 02/12/2026
+
+Điểm vào hiện hành: [PROJECT_CONTEXT.md](../../PROJECT_CONTEXT.md). UX Blueprint 01–02/12: Feature 01/02/03/04/05/08/15/16/19/22/23/25/28/44. Các đoạn continuation cũ là lịch sử nếu trái với quyết định mới hơn. Feature 42 là GP-Net sau Refund/Recovery; Feature 44 là Credit Term cảnh báo; Feature 45 là monthly commission. UAT 26/11 chỉ TEST; milestone hiện tại là UX Blueprint.
+
 ## Audit kỹ thuật GĐ1 · 20/11/2026
 
 [Feature 43](43-gd1-completion-decision-backlog.md#audit-kỹ-thuật-gđ1--20112026) ghi trạng thái Chuyên tuyến nhiều Lot, popup giá khi đổi Service và các việc còn lại để nghiệm thu.

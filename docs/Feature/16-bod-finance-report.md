@@ -1,3 +1,7 @@
+## Context recovery — 02/12/2026
+
+APPROVED Financial Health: kỳ nội bộ tháng, tổng hợp ngày cuối tháng. KPI1 GP-Net trước Fixed Cost ≥ 120% Fixed Cost cùng kỳ; bảng Fixed Cost điều chỉnh trong tháng, tổng hợp cuối tháng. Fixed Cost khác Internal Expenses (Feature 22). KPI2: khách mới sau hai tháng, chọn 20% Order có margin cao nhất trong tháng đánh giá, so sánh margin nhóm với margin trung bình toàn doanh nghiệp (mọi dịch vụ/khách trong tháng). Không dùng tỷ trọng doanh thu của Client đạt margin như phương án cũ. OPEN: mốc first Order hay Testing→Đang sử dụng, cách tổng hợp margin, boundary/top 20% và dữ liệu thiếu. Không build công thức chưa chốt. Balance/công nợ quá hạn/cash flow vẫn thuộc báo cáo tổng hợp, không thay hai KPI chính. GP-Net hiện hành theo Feature 42; không đánh đồng với GP-Base/commission.
+
 ## VND commission inputs — 17/11/2026
 [Feature 36](36-vnd-commission-report.md): BOD-only VND monthly report now adds historical Sales/group and Order inputs. Signed GP remains separate from per-Order positive GP; cancelled Orders are excluded from consideration. Missing Base/attribution and Claim-refund derived totals remain unavailable. No commission payout/rate or Claim allocation is created. Reads use one database snapshot.
 
